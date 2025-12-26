@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <nav id="navbar">
+    <header>CSS: Cascading Style Sheets</header>
+    <ul>
+      <li>
+        <a class="nav-link" href="#Introduction">Introduction</a>
+      </li>
+      <li>
+        <a class="nav-link" href="#Adding_CSS_to_our_document">Adding CSS to our document</a>
+      </li>
+      <li>
+        <a class="nav-link" href="#CSS_Selectors">CSS Selectors</a>
+      </li>
+      <li>
+        <a class="nav-link" href="#Pseudo-classes_and_pseudo-elements">Pseudo-classes and pseudo-elements</a>
+      </li>
+      <li>
+        <a class="nav-link" href="#CSS_value">CSS value</a>
+      </li>
+      <li>
+        <a class="nav-link" href="#Flexbox">Flexbox</a>
+      </li>
+      <li>
+        <a class="nav-link" href="#CSS_grid">CSS grid</a>
+      </li>
+    </ul>
+  </nav>
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <atricle>
+        <p>Cascading Style Sheets (CSS) is a stylesheet language used to describe the presentation of a document written in HTML or XML (including XML dialects such as SVG, MathML or XHTML). CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+        <p>CSS is among the core languages of the open web and is standardized across Web browsers according to W3C specifications. Previously, the development of various parts of CSS specification was done synchronously, which allowed the versioning of the latest recommendations. You might have heard about CSS1, CSS2.1, or even CSS3. There will never be a CSS3 or a CSS4; rather, everything is now just "CSS" with individual CSS modules having version numbers.</p>
+      </article>
+    </section>
+    <section class="main-section" id="Adding_CSS_to_our_document">
+      <header>Adding CSS to our document</header>
+      <atricle>
+        <p>An external stylesheet contains CSS in a separate file with a .css extension. This is the most common and useful method of bringing CSS to a document. You can link a single CSS file to multiple web pages, styling all of them with the same CSS stylesheet.</p>
+        <p>To link styles.css to index.html, add the following line somewhere inside the <head> of the HTML document:</p>
+        <code>link rel="stylesheet" href="styles.css" </code>
+        <p>This <code>link</code> element tells the browser that we have a stylesheet, using the rel attribute, and the location of that stylesheet as the value of the href attribute. You can test that the CSS works by adding a rule to <code>styles.css.</code></p>
+      </article>
+    </section>
+    <section class="main-section" id="CSS_Selectors">
+      <header>CSS Selectors</header>
+      <atricle>
+        <p>CSS Selectors are used to target HTML elements on your pages, allowing you to apply styles based on their ID, class, type attributes, and more. There are mainly 5 types of selectors.</p>
+        <ul>
+          <li><p>Basic CSS Selectors: These are used to target elements by tag, .class, or # ID for fundamental styling needs.</p></li>
+          <li><p>Combinators: Ideal for styling elements based on their DOM relationships (e.g., parent-child or sibling relationships).</p></li>
+          <li><p>Group Selectors: These are used to apply the same styles to multiple unrelated elements simultaneously.</p></li>
+          <li><p>Attribute Selectors: Perfect for styling elements based on specific attributes or values, such as form inputs or links with certain prefixes or states.</p></li>
+          <li><p>Pseudo-Classes: Best for styling elements dynamically or interactively, like: hover for user interaction, or <code>:nth-child()</code> for structural styling.</p></li>
+          <li><p>More information you can find here: <a href="https://www.geeksforgeeks.org/css/css-selectors/">https://www.geeksforgeeks.org/</a></p></li>
+        </ul>
+      </article>
+    </section>
+    <section class="main-section" id="Pseudo-classes_and_pseudo-elements">
+      <header>Pseudo-classes and pseudo-elements</header>
+      <atricle>
+        <p>A pseudo-class is a selector that selects elements that are in a specific state, for example, they are the first element of their type, or they are being hovered over by the mouse pointer. They tend to act as if you had applied a class to some part of your document, often helping you cut down on excess classes in your markup, and giving you more flexible, maintainable code.</p>
+        <p>Pseudo-classes are keywords that start with a colon. For example, <code>:hover</code> is a pseudo-class.</p>
+        <p>User Action Pseudo-classes</p>
+        <ul>
+          <li><code>:hover</code>— when the mouse pointer is over the element.</li>
+          <li><code>:active</code>— when the element is being clicked/activated.</li>
+          <li><code>:focus</code>— when the element has focus (e.g., an input after clicking or tabbing).</li>
+          <li><code>:visited</code> — for links that have already been visited.</li>
+          <li><code>:link</code>— for links that have not yet been visited</li>
+        </ul>
+        <p>Structural Pseudo-classes</p>
+        <ul>
+          <li><code>:first-child</code>— the first child of its parent.</li>
+          <li><code>:last-child</code> — the last child of its parent.</li>
+          <li><code>:nth-child(n)</code>— the n-th child of its parent (supports formulas like an+b).</li>
+          <li><code>:first-of-type</code>  — the first element of its type within the parent.</li>
+          <li><code>:nth-of-type(n)</code> — the n-th element of its type within the parent.</li>
+          <li>etc.</li>
+        </ul>
+        <p>There are also UI State Pseudo-classes, Negation and Targeting and other useful Pseudo-classes</p>
+      </article>
+    </section>
+    <section class="main-section" id="CSS_value">
+      <header>CSS value</header>
+      <atricle>
+        <p>CSS values define what types of value are valid for each CSS property. For example, you can specify colors for the values of color or border-color, but not lengths or percentages.</p>
+        <p>In CSS specifications, and on the property pages here on MDN, you will be able to spot value types as they will be surrounded by angle brackets (<, >) — such as <color> or <length>. When you see the value type <color> as valid for a particular property, that means you can use any valid color as a value for that property, as listed on the <color> reference page.</p>
+        <p>Sometimes value types and properties can have the same, or similar names — For example, there is a color property and a <color> data type. You can use the angle brackets to determine which one you are studying in each case. HTML elements also use angle brackets, but it should be clear from the context which one you are looking at. If you are not sure, try searching for it on MDN.</p>
+      </article>
+    </section>
+    <section class="main-section" id="Flexbox">
+      <header>Flexbox</header>
+      <atricle>
+        <p>Flexbox is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill additional space or shrink to fit into smaller spaces. This article explains all the fundamentals.</p>
+        <p>CSS flexible box layout enables you to:</p>
+        <ul>
+          <li>Vertically center a block of content inside its parent.</li>
+          <li>Make all the children of a container take up an equal amount of the available width/height, regardless of how much width/height is available.</li>
+          <li>Make all columns in a multiple-column layout adopt the same height even if they contain a different amount of content.</li>
+        </ul>
+      </article>
+    </section>
+    <section class="main-section" id="CSS_grid">
+      <header>CSS grid</header>
+      <atricle>
+        <p>A grid is a collection of horizontal and vertical lines creating a pattern against which we can line up our design elements. They help us to create layouts in which our elements won't jump around or change width as we move from page to page, providing greater consistency on our websites.
+        </p>
+        <p>
+        A grid will typically have columns, rows, and then gaps between each row and column. The gaps are commonly referred to as gutters.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
